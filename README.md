@@ -45,9 +45,6 @@ https://inspira-website-sigma.vercel.app/
 2. Open: Open index.html in your browser
 3. Deploy: Push to Vercel for live hosting
 
-## Prompt Report
-See PROMPT_REPORT.md for detailed documentation of all prompts used.
-
 ## License
 Open source for INSPIRA 2026 competition
 
