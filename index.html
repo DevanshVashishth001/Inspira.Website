@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Women Founders in AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="custom-cursor-dot" id="cursorDot"></div>
+
+  <!-- Exit Intent Popup -->
+  <div class="overlay" id="exitOverlay"></div>
+  <div class="exit-popup" id="exitPopup">
+    <button class="exit-popup-close" id="exitPopupClose" aria-label="Close">&times;</button>
+    <div class="exit-popup-star">&#9733;</div>
+    <h3>Get Weekly AI Founder Insights</h3>
+    <p>Stories, resources, and opportunities delivered to your inbox.</p>
+    <form class="exit-popup-form" id="exitPopupForm">
+      <input type="email" placeholder="Enter your email" required />
+      <button type="submit">Sign Up</button>
+    </form>
+  </div>
+
+  <!-- Founder Detail Modal -->
+  <div class="overlay" id="founderOverlay"></div>
+  <div class="founder-modal" id="founderModal" role="dialog" aria-modal="true">
+    <button class="founder-modal-close" id="founderModalClose" aria-label="Close">&times;</button>
+    <div class="founder-modal-inner" id="founderModalInner"></div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo">Women Founders in AI</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="#hero"      class="nav-link" data-section="hero">Home</a>
+        <a href="#founders"  class="nav-link" data-section="founders">Founders</a>
+        <a href="#mentor"    class="nav-link" data-section="mentor">Mentor</a>
+        <a href="#timeline"  class="nav-link" data-section="timeline">Timeline</a>
+        <a href="#resources" class="nav-link" data-section="resources">Resources</a>
+      </nav>
+      <a href="#resources" class="btn btn-gold nav-join">Join Community</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-noise"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-eyebrow hero-anim" style="--d:0s">INSPIRA &nbsp;&#8212;&nbsp; 2026</div>
+        <h1 class="hero-title hero-anim" style="--d:.12s">
+          The Founders<br>of <em class="hero-title-accent">AI</em>
+        </h1>
+        <p class="hero-sub hero-anim" style="--d:.24s">Inspiring women building the future — one breakthrough at a time.</p>
+        <div class="hero-actions hero-anim" style="--d:.36s">
+          <a href="#founders" class="btn btn-gold">Explore Founders</a>
+          <a href="#mentor" class="btn btn-outline">Chat with Mentor</a>
+        </div>
+        <div class="hero-stats hero-anim" style="--d:.48s">
+          <div class="hero-stat">
+            <span class="stat-num" data-target="8">0</span><span class="stat-num-plus">+</span>
+            <span class="stat-label">Founders</span>
+          </div>
+          <div class="hero-stat-div"></div>
+          <div class="hero-stat">
+            <span class="stat-num" data-target="40">0</span><span class="stat-num-plus">+</span>
+            <span class="stat-label">Countries</span>
+          </div>
+          <div class="hero-stat-div"></div>
+          <div class="hero-stat">
+            <span class="stat-num" data-target="12">0</span><span class="stat-num-plus">+</span>
+            <span class="stat-label">Resources</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right hero-anim" style="--d:.2s">
+        <div class="hero-portrait-stack">
+          <div class="hero-portrait hero-portrait-1">
+            <img src="https://images.pexels.com/photos/3765114/pexels-photo-3765114.jpeg?auto=compress&cs=tinysrgb&w=600&h=700&fit=crop" alt="AI Founder" />
+            <div class="portrait-label"><span>Priya Gupta</span><span class="portrait-role">AILearn India</span></div>
+          </div>
+          <div class="hero-portrait hero-portrait-2">
+            <img src="https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg?auto=compress&cs=tinysrgb&w=400&h=500&fit=crop" alt="Sophia Chen" />
+            <div class="portrait-label portrait-label-sm"><span>Sophia Chen</span><span class="portrait-role">WomenInML</span></div>
+          </div>
+          <div class="hero-portrait hero-portrait-3">
+            <img src="https://images.pexels.com/photos/5905446/pexels-photo-5905446.jpeg?auto=compress&cs=tinysrgb&w=300&h=380&fit=crop" alt="Amara Okonkwo" />
+          </div>
+          <div class="hero-badge">
+            <div class="hero-badge-inner">
+              <span class="hero-badge-num">2026</span>
+              <span class="hero-badge-label">INSPIRA</span>
+            </div>
+          </div>
+          <div class="hero-glow-orb"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Marquee Ticker -->
+  <div class="ticker-band" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Priya Gupta</span><span class="ticker-dot">&#9679;</span>
+      <span>Sophia Chen</span><span class="ticker-dot">&#9679;</span>
+      <span>Amara Okonkwo</span><span class="ticker-dot">&#9679;</span>
+      <span>Natasha Volkov</span><span class="ticker-dot">&#9679;</span>
+      <span>Keya Dutta</span><span class="ticker-dot">&#9679;</span>
+      <span>Dr. Fatima Al-Mansouri</span><span class="ticker-dot">&#9679;</span>
+      <span>Avni Sharma</span><span class="ticker-dot">&#9679;</span>
+      <span>Zara Patel</span><span class="ticker-dot">&#9679;</span>
+      <!-- duplicate for seamless loop -->
+      <span>Priya Gupta</span><span class="ticker-dot">&#9679;</span>
+      <span>Sophia Chen</span><span class="ticker-dot">&#9679;</span>
+      <span>Amara Okonkwo</span><span class="ticker-dot">&#9679;</span>
+      <span>Natasha Volkov</span><span class="ticker-dot">&#9679;</span>
+      <span>Keya Dutta</span><span class="ticker-dot">&#9679;</span>
+      <span>Dr. Fatima Al-Mansouri</span><span class="ticker-dot">&#9679;</span>
+      <span>Avni Sharma</span><span class="ticker-dot">&#9679;</span>
+      <span>Zara Patel</span><span class="ticker-dot">&#9679;</span>
+    </div>
+  </div>
+
+  <!-- Founders Carousel Section -->
+  <section class="section founders-section" id="founders">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <div class="section-eyebrow">Meet the Visionaries</div>
+        <h2 class="section-title">Women Founders in AI</h2>
+        <p class="section-sub">Trailblazers shaping the future of artificial intelligence</p>
+      </div>
+    </div>
+    <div class="carousel-outer">
+      <button class="carousel-arrow carousel-prev" id="carouselPrev" aria-label="Previous founders">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="carousel-viewport" id="carouselViewport">
+        <div class="carousel-track" id="carouselTrack"></div>
+      </div>
+      <button class="carousel-arrow carousel-next" id="carouselNext" aria-label="Next founders">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </section>
+
+  <!-- AI Mentor Section -->
+  <section class="section mentor-section" id="mentor">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <div class="section-eyebrow">AI-Powered Guidance</div>
+        <h2 class="section-title">Meet Your AI Mentor</h2>
+        <p class="section-sub">Get personalized advice for your career in AI</p>
+      </div>
+      <div class="mentor-cols">
+        <div class="mentor-chat-preview fade-in-up">
+          <div class="chat-header">
+            <div class="chat-avatar">M</div>
+            <div>
+              <div class="chat-name">AI Mentor</div>
+              <div class="chat-status">&#9679; Online</div>
+            </div>
+          </div>
+          <div class="chat-messages">
+            <div class="chat-msg bot"><span>Hi! I'm your AI Mentor. I'm here to help you navigate your journey in tech and AI. What would you like to explore today?</span></div>
+            <div class="chat-msg user"><span>How do I start a career in AI?</span></div>
+            <div class="chat-msg bot"><span>Start by learning Python and ML fundamentals. Build projects, join communities like WiML, and network at conferences like NeurIPS...</span></div>
+          </div>
+        </div>
+        <div class="mentor-benefits fade-in-up">
+          <ul class="benefits-list">
+            <li>
+              <div class="benefit-icon">&#127919;</div>
+              <div><strong>Personalized Guidance</strong><p>Get advice tailored to your background, goals, and experience level.</p></div>
+            </li>
+            <li>
+              <div class="benefit-icon">&#128218;</div>
+              <div><strong>Curated Resources</strong><p>Access hand-picked courses, articles, and tools for every stage of your AI journey.</p></div>
+            </li>
+            <li>
+              <div class="benefit-icon">&#128200;</div>
+              <div><strong>Career Strategy</strong><p>Learn how to position yourself, build your portfolio, and land opportunities in AI.</p></div>
+            </li>
+          </ul>
+          <button class="btn btn-coral" id="openChatBtn">Start Chat</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chatbot Modal -->
+  <div class="overlay" id="chatOverlay"></div>
+  <div class="chatbot-modal" id="chatbotModal" role="dialog" aria-modal="true" aria-label="AI Mentor Chat">
+    <div class="chatbot-header">
+      <div class="chat-avatar">M</div>
+      <div><div class="chat-name">AI Career Mentor</div><div class="chat-status">&#9679; Online</div></div>
+      <button class="chatbot-close" id="closeChatBtn" aria-label="Close">&times;</button>
+    </div>
+    <div class="chatbot-messages" id="chatMessages">
+      <div class="chat-msg bot"><span>Hi! I'm your AI Career Mentor. I can help with career roadmaps, skill guidance, resource recommendations, funding, and mindset. What's your situation right now?</span></div>
+    </div>
+    <div class="chatbot-suggestions" id="chatSuggestions">
+      <button class="suggestion-btn" data-key="roadmap">My roadmap?</button>
+      <button class="suggestion-btn" data-key="python">Learn Python?</button>
+      <button class="suggestion-btn" data-key="career">Career switch?</button>
+      <button class="suggestion-btn" data-key="imposter">Imposter syndrome?</button>
+      <button class="suggestion-btn" data-key="funding">Get funded?</button>
+      <button class="suggestion-btn" data-key="community">Find community?</button>
+    </div>
+    <div class="chatbot-input-area">
+      <input type="text" id="chatInput" placeholder="Type a message..." />
+      <button id="chatSend" aria-label="Send">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Timeline -->
+  <section class="section timeline-section" id="timeline">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <div class="section-eyebrow">A Legacy of Brilliance</div>
+        <h2 class="section-title">Women Who Shaped AI</h2>
+        <p class="section-sub">Across decades, these pioneers changed everything</p>
+      </div>
+      <div class="timeline" id="timelineEl"></div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="section resources-section" id="resources">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <div class="section-eyebrow" style="color:rgba(201,169,97,0.9)">Curated for You</div>
+        <h2 class="section-title">Learn &amp; Grow</h2>
+        <p class="section-sub" style="color:rgba(245,245,245,0.65)">12 hand-picked resources across skills, leadership, funding &amp; community</p>
+      </div>
+      <div class="res-tabs-row" id="resourceTabs"></div>
+      <div class="resources-grid" id="resourcesGrid"></div>
+      <div class="res-chatbot-cta fade-in-up">
+        <div class="res-cta-inner">
+          <div class="res-cta-left">
+            <div class="res-cta-icon">&#129302;</div>
+            <div>
+              <div class="res-cta-title">Not sure where to start?</div>
+              <div class="res-cta-sub">Tell the AI Mentor about your background and get a personalised learning path in seconds.</div>
+            </div>
+          </div>
+          <button class="btn btn-gold" id="openChatBtnRes">Get My Roadmap</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">Women Founders in AI</div>
+          <p class="footer-desc">Celebrating and empowering women building the future of artificial intelligence.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-btn" aria-label="Instagram">&#9678;</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#founders">Founders</a></li>
+            <li><a href="#mentor">AI Mentor</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#resources">Resources</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Community</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.womenwhocode.com/" target="_blank" rel="noopener">Women Who Code</a></li>
+            <li><a href="https://www.iwids.org/" target="_blank" rel="noopener">IWIDS (India)</a></li>
+            <li><a href="https://www.indiehackers.com/" target="_blank" rel="noopener">Indie Hackers</a></li>
+            <li><a href="https://ventureforamerica.org/" target="_blank" rel="noopener">Venture for America</a></li>
+            <li><a href="https://www.startupschool.org/" target="_blank" rel="noopener">YC Startup School</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p>Weekly insights from women in AI, delivered to you.</p>
+          <form class="footer-form" id="footerForm">
+            <input type="email" placeholder="Your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&#169; 2026 Women Founders in AI &nbsp;|&nbsp; Built for INSPIRA &nbsp;|&nbsp; Celebrating pioneers past &amp; present</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Chat FAB -->
+  <button class="chat-fab" id="chatFab" aria-label="Open AI Mentor">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span class="chat-fab-label">AI Mentor</span>
+  </button>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
