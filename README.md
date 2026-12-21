@@ -40,11 +40,6 @@ https://inspira-website-sigma.vercel.app/
 - Best Practices: 92+
 - SEO: 90+
 
-## How to Use
-1. Clone: `git clone https://github.com/[opticorecloud]/Inspira.Website.git`
-2. Open: Open index.html in your browser
-3. Deploy: Push to Vercel for live hosting
-
 ## License
 Open source for INSPIRA 2026 competition
 
